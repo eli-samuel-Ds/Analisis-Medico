@@ -1,0 +1,7 @@
+# Ignorar carpetas de entorno/IDE
+.idea/
+.venv/
+
+# Archivos temporales y documentos de interpretación
+~$terpretacion.docx
+Interpretacion.docx
